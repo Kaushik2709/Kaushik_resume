@@ -1,0 +1,20 @@
+import { Heart } from "lucide-react";
+
+const Footer = () => {
+  return (
+    <footer className="py-8 px-6 border-t border-border">
+      <div className="container mx-auto max-w-6xl">
+        <div className="flex flex-col md:flex-row items-center justify-between gap-4">
+          <p className="text-muted-foreground text-center md:text-left">
+            © {new Date().getFullYear()} Kaushik Mukherjee. All rights reserved.
+          </p>
+          <p className="flex items-center gap-2 text-muted-foreground">
+            Built with <Heart className="w-4 h-4 text-primary fill-primary" /> using React & Tailwind CSS
+          </p>
+        </div>
+      </div>
+    </footer>
+  );
+};
+
+export default Footer;
